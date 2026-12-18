@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Planifica tus clases individuales de inglés para el trabajo con Silvia Dillon.">
+<title>Planifica tu inglés profesional | Silvia Dillon</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><span class="monogram" aria-hidden="true">SD</span><strong>Silvia Dillon</strong><span class="us-flag" role="img" aria-label="Bandera de Estados Unidos"><span class="flag-stars" aria-hidden="true"><span>★★★★★★</span><span>★★★★★</span><span>★★★★★★</span><span>★★★★★</span><span>★★★★★★</span><span>★★★★★</span><span>★★★★★★</span><span>★★★★★</span><span>★★★★★★</span></span></span><span class="brand-detail">Academia de inglés online</span></header>
+<main>
+<section class="intro">
+<p class="eyebrow">CLASES INDIVIDUALES EN LÍNEA</p>
+<h1>Planifica tu inglés profesional</h1>
+<p>Practica el inglés que necesitas para reuniones, entrevistas y presentaciones.</p>
+<p>Con Silvia Dillon, docente con experiencia universitaria en niveles A1 a B2.</p>
+<p class="demo">Demo · Horarios y tarifas de ejemplo en USD.</p>
+</section>
+<section class="card" aria-labelledby="plan">
+<h2 id="plan">Arma tu plan de clases</h2>
+<form id="planner" novalidate>
+<label for="level">¿Cuál es tu nivel de inglés?</label>
+<select id="level" name="level" required aria-describedby="level-error">
+<option value="">Selecciona tu nivel</option>
+<option>A1</option>
+<option>A2</option>
+<option>B1</option>
+<option>B2</option>
+</select>
+<p class="field-error" id="level-error" hidden>Selecciona tu nivel de inglés para continuar.</p>
+<label for="focus">¿Qué quieres practicar?</label>
+<select id="focus" name="focus"><option>Reuniones de trabajo</option><option>Entrevistas laborales</option><option>Presentaciones profesionales</option></select>
+<div class="pair">
+<div><label for="day">Día preferido</label><select id="day" name="day" required aria-describedby="day-error"><option value="">Selecciona un día</option><option>Lunes</option><option>Martes</option><option>Miércoles</option><option>Jueves</option><option>Viernes</option></select><p class="field-error" id="day-error" hidden>Selecciona un día para continuar.</p></div>
+<div><label for="time">Hora de Quito (UTC−5)</label><select id="time" name="time" required aria-describedby="time-error"><option value="">Selecciona una hora</option><option>12:00</option><option>14:00</option><option>16:00</option><option>17:00</option></select><p class="field-error" id="time-error" hidden>Selecciona una hora para continuar.</p></div>
+</div>
+<label for="format">Formato</label>
+<select id="format" name="format" aria-describedby="rate"></select>
+<p class="muted" id="rate"></p>
+<div id="quantity-row">
+<label for="quantity">Número de clases de 60 minutos</label>
+<select id="quantity" name="quantity"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+</div>
+<p class="muted">Silvia confirmará la disponibilidad y acordará contigo las fechas.</p>
+<div class="summary"><div class="total"><span>Total estimado</span><output id="total" aria-live="polite"></output></div>
+<button class="primary" type="submit">Preparar mensaje para WhatsApp</button></div>
+</form>
+<section id="message-panel" hidden aria-labelledby="message-title">
+<h3 id="message-title" tabindex="-1">Tu mensaje para WhatsApp</h3>
+<p id="demo-note" class="muted" hidden>En esta demo puedes copiar el mensaje. El envío queda disponible al configurar el número de Silvia.</p>
+<textarea id="message" aria-labelledby="message-title" rows="7" readonly></textarea>
+<div class="actions"><button id="copy" type="button">Copiar mensaje</button><a id="whatsapp" target="_blank" rel="noopener noreferrer" hidden>Abrir WhatsApp</a></div>
+<p class="muted" id="status" role="status"></p>
+</section>
+</section>
+</main>
+</body>
+</html>
