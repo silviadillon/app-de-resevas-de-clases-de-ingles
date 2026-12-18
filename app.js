@@ -1,7 +1,7 @@
 'use strict';
 
 // Escribe el número autorizado con código de país y solo dígitos.
-const whatsappNumber = '';
+const whatsappNumber = '593999543946';
 const formats = {
   trial: { label: 'Clase de prueba · 30 minutos', rate: 0 },
   regular: { label: 'Clase individual · 60 minutos', rate: 20 }
